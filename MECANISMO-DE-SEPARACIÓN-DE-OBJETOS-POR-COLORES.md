@@ -1,4 +1,4 @@
-![](C:\Users\Oscar M\Desktop\Abril Julio 2018\EC3882 - Laboratorio de Proyectos 2\Brazo.jpg)
+![](https://static7.depositphotos.com/1100445/767/i/950/depositphotos_7678176-stock-photo-black-and-yellow-robotic-arm.jpg)
 
 RESUMEN
 

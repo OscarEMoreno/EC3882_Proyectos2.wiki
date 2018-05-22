@@ -1,3 +1,5 @@
+![](C:\Users\Oscar M\Desktop\Abril Julio 2018\EC3882 - Laboratorio de Proyectos 2\Braxo.jpg)
+
 RESUMEN
 
 En el presente trabajo se expone una propuesta basada en los parámetros establecidos previamente para el proyecto, con una utilidad a muchos niveles diferentes, sobre todo el industrial. La automatización siempre es un objetivo en grandes industrias que beneficia en términos de costo y tiempo el proceso productivo y, aunque en algunos casos no es la mejor opción hacerlo, suele ser de mucha utilidad el manipular los artefactos o dispositivos a emplear con un elemento externo que asegure mantener de forma precisa el agarre sobre el mismo, así como la ejecución de movimientos y operaciones. En el presente trabajo se pretende desarrollar una forma automatizada de separar objetos por su color mediante un elemento clásico de esta área de la mecatrónica: un brazo robótico. El mismo será un prototipo a pequeña escala de lo que se pudiese implementar industrialmente. Aquí se expone la idea inicial planteada para el sistema completo.

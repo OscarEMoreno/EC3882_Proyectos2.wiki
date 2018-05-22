@@ -1,4 +1,4 @@
-![](C:\Users\Oscar M\Desktop\Abril Julio 2018\EC3882 - Laboratorio de Proyectos 2\Braxo.jpg)
+![](C:\Users\Oscar M\Desktop\Abril Julio 2018\EC3882 - Laboratorio de Proyectos 2\Brazo.jpg)
 
 RESUMEN
 

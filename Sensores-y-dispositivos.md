@@ -1,5 +1,5 @@
  - **Brazo Robótico**
 
-** - Acelerómetro de 2 ejes** 
+- **Acelerómetro de 2 ejes** 
 
-** - Sensores de efecto Hall **
+- **Sensores de efecto Hall**

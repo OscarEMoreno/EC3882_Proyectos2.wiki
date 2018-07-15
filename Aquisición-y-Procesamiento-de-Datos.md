@@ -17,7 +17,7 @@ Figura A: Protocolo de comunicación implementado.
 **Comunicación entre DemoQE y PC vía puerto serial**
 
 
-Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinusoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 18. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabezero F2, el cual señalaba que solo se enviarían 2 tramas durante la experiencia.
+Para esta fase, se procedió a enviar un mensaje desde el DemoQE a la pc. Dicho mensaje consistía en una señal sinusoidal proveniente del generador de funciones que, a través del puerto F0, cuyo correspondiente pin de salida es el 18. Para fines prácticos, el protocolo de comunicación implementado en esta etapa consistía de un cabecero F2, el cual señalaba que solo se enviarían 2 tramas durante la experiencia.
 
 
 ![](https://github.com/OscarEMoreno/EC3882_Proyectos2/blob/master/Asignacion%20de%20Pines.jpg)

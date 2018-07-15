@@ -11,5 +11,6 @@ Adquisición Digital:
 
 
 Reguladores de Voltaje: 
+(De 5V y de 3V)
 
 ![](https://github.com/OscarEMoreno/EC3882_Proyectos2/blob/master/Imagenes/Regulaci%C3%B3n%20Voltaje.png)

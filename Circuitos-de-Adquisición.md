@@ -6,4 +6,10 @@ Adquisición Analógica:
 
 
 Adquisición Digital: 
+
+![](https://github.com/OscarEMoreno/EC3882_Proyectos2/blob/master/Imagenes/Adquisici%C3%B3n%20Digital.png)
+
+
 Reguladores de Voltaje: 
+
+![](https://github.com/OscarEMoreno/EC3882_Proyectos2/blob/master/Imagenes/Regulaci%C3%B3n%20Voltaje.png)

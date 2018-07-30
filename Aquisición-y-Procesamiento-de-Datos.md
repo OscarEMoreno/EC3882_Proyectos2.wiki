@@ -1,4 +1,4 @@
-Para esta práctica, se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE MC9S08QE128, micro-procesador de freescale, y la compuatadora. inicialmente se planteó realizar la prueba de comunicación haciendo uso del potenciómetro, puerto PTA1, pero después se cambió el puerto al PTF0 y se procedió a introducir una señal Sinusoidal a la entrada del mismo. Para lograr esto, primordialmente se estableció un protocolo de comunicación para el envío de los datos en ambos sentidos. el mismo consiste de lo siguiente:
+Se procedió a plantear un modelo que permitiera la comunicación entre el DemoQE MC9S08QE128, micro-procesador de freescale, y la computadora. Inicialmente se planteó realizar la prueba de comunicación haciendo uso del potenciómetro, puerto PTA1, pero después se cambió el puerto al PTF0 y se procedió a introducir una señal Sinusoidal a la entrada del mismo. Para lograr esto, primordialmente se estableció un protocolo de comunicación para el envío de los datos en ambos sentidos. El mismo consiste de lo siguiente:
 
 **Protocolo de Comunicaciones**
 
@@ -34,3 +34,96 @@ Figura D: Señal Cuadrada.
 
 ![](https://github.com/OscarEMoreno/EC3882_Proyectos2/blob/master/triangular.png)
 Figura E: Señal Triangular.
+
+
+## Configuración del DemoQE
+
+Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear y configurar componentes que funcionan con los microprocesadores o tarjetas freescale. Esta herramienta está disponible en el IDE de CodeWarrior.
+
+**Componentes del Processor Expert**
+
+Configuracion del CPU
+El ProccesorExpert permite realizar configuraciones basicas sobre el CPU
+
+* CPU type: MC9S08QE128CLK
+* Clock Settings: Interrupts Enabled
+* High speed clock: Internal Clock 32.768 kHz
+* Internal bus clock: 16.777216 MHz
+* AD1 Convertidor ADC
+
+
+Los convertidores ADC fueron utilizados en el proyecto para obtener los valores de las señales analógicas, la configuración utilizada fue la siguiente:
+
+* A/D converter: ADC
+* Sharing: Deshabilitado
+* Interrupt service/event: Habilitado
+* A/D Channels: 2
+* Channel0: PTA0
+* Channel1: PTA1
+* A/D resolution: autoselect
+* Conversion time: 11.5 uS
+* AS1 Serial Asincrono
+
+
+**PWM1: Pulse Width Modulation**
+
+* PWM or PPG device: TPM32
+* Output pin: PTC2
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**PWM2:**
+
+* PWM or PPG device: TPM32
+* Output pin: PTC3
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**PWM3:**
+
+* PWM or PPG device: TPM32
+* Output pin: PTC4
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**PWM4:**
+
+* PWM or PPG device: TPM32
+* Output pin: PTC5
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**PWM5:**
+
+* PWM or PPG device: TPMCH3
+* Output pin: PTA0
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**PWM6:**
+
+* PWM or PPG device: TPMCH3
+* Output pin: PTB5
+* Interrupt service/event: Deshabilitado
+* Periodo: 15 mseg
+* Starting pulse width: 0ms
+
+**BitIO: Bit0**
+
+* Pin for IO: PTC0_TPM3CH0
+* Direction: Input
+
+**BitIO: Bit1**
+
+* Pin for IO: PTC1_TPM3CH1
+* Direction: Input
+
+**BitIO: Bit2**
+
+* Pin for IO: PTA2
+* Direction: Input
